@@ -1,0 +1,1 @@
+Serverless AWS web app for tailoring thread inventory and colour matching. Sample thread shades from spool photos, auto-assign rack-shelf-bin locations in DynamoDB, upload images to S3 via presigned URLs, and match customer fabric requests against stock using CIELAB Delta E and a 150-shade catalogue.
